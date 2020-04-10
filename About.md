@@ -1,13 +1,13 @@
-![Stadia Plus](https://i.imgur.com/9jKN7em.png)
-
-### About Stadia+
+### About
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-Stadia+ extends Google Stadia on Google Chrome with additional features, such as custom filters and in game network monitoring. See list of features down below.
+Stadia+ is an extension for Google Chrome that extends Google Stadia with additional features, such as custom filters and in game network monitoring. See full list of features below, or click [here](https://github.com/Mafrans/StadiaPlus/wiki/About#features).
 
-Stadia+ is an open-source Google Chrome extension improving and adding onto Stadia's already existing features. It was created with the goal of uniting the scattered tampermonkey scripts and features into a single free and easy to install extension. Since it's release it has garnered over 5000 users and 29 five star ratings on the Chrome Web Store.
+Stadia+ was created with the goal of uniting the scattered Tampermonkey scripts and features from the Stadia community into a single free and easy to install extension. 
 
-Stadia+ is a free and open-source extension, its source code is available in the packaged zip file and on [https://github.com/Mafrans/StadiaPlus](https://github.com/Mafrans/StadiaPlus).
+Since release Stadia+ has garnered over 5000 users and 29 five star ratings on the Chrome Web Store.
+
+Source code is available in the packaged zip file and on [https://github.com/Mafrans/StadiaPlus](https://github.com/Mafrans/StadiaPlus).
 
 ### Features:
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
