@@ -21,6 +21,7 @@ If you're new to Stadia+, make sure to read through our [[Getting Started]] guid
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 [![Available in the Chrome Web Store](https://developer.chrome.com/webstore/images/ChromeWebStore_Badge_v2_206x58.png)](https://chrome.google.com/webstore/detail/bbhmnnecicphphjamhdefpagipoegijd)
+
 _Current version: 1.4.2_
 
 Stadia+ is available wherever Google Chrome desktop is available. It requires support for extensions to be installed.
