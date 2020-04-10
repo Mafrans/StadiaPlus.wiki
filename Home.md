@@ -6,7 +6,7 @@ Stadia+ is an extension for Google [Stadia](https://stadia.google.com), Google's
 
 If you're new to Stadia+, make sure to read through our [[Getting Started]] guide.
 
-### Features:
+### Features
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 - Network monitoring via in-game overlay
@@ -28,7 +28,7 @@ All public builds of Stadia+ are also available to download in the [Github relea
 
 Want to receive notifications whenever Stadia+ is updated? Join the [Discord](https://discord.gg/2VDbEQ8)!
 
-### Need help?
+### Support
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 Make sure to check our list of [[Known Issues]]. You can also contact the developer to ask for assistance through the [Discord](https://discord.gg/2VDbEQ8).
