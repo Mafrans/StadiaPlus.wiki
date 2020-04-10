@@ -1,7 +1,7 @@
 ![Stadia Plus](https://i.imgur.com/9jKN7em.png)
 
 ### About Stadia+
-![Heading divider](https://i.imgur.com/nCPNoib.png)
+![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 Stadia+ extends Google Stadia on Google Chrome with additional features, such as custom filters and in game network monitoring. See list of features down below.
 
@@ -10,7 +10,7 @@ Stadia+ is an open-source Google Chrome extension improving and adding onto Stad
 Stadia+ is a free and open-source extension, its source code is available in the packaged zip file and on [https://github.com/Mafrans/StadiaPlus](https://github.com/Mafrans/StadiaPlus).
 
 ### Features:
-![Heading divider](https://i.imgur.com/nCPNoib.png)
+![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 - Network monitoring via in-game overlay
 - Forced 4K resolution for displays with less than 4K resolution
