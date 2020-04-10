@@ -9,4 +9,4 @@
 ### Found an issue that's not known? 
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-Head over to the [Stadia+ official Discord server](https://discord.gg/2VDbEQ8) to give feedback.
+Head over to the [Stadia+ Discord server](https://discord.gg/2VDbEQ8) or submit an [issue](https://github.com/Mafrans/StadiaPlus/issues/new) to give feedback.
