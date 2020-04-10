@@ -7,7 +7,10 @@ If you're new to Stadia+, make sure to read through our [[Getting Started]] guid
 ## Download
 [![Available in the Chrome Web Store](https://developer.chrome.com/webstore/images/ChromeWebStore_Badge_v2_206x58.png)](https://chrome.google.com/webstore/detail/bbhmnnecicphphjamhdefpagipoegijd/publish-accepted?authuser=0&hl=sv)
 
+Stadia+ is available wherever Google Chrome desktop is available. It requires support for extensions to be installed.
+
 All public builds of Stadia+ are also available to download in the [Github release section](https://github.com/Mafrans/StadiaPlus/releases).
+
 Want to receive notifications whenever Stadia+ is updated? Join the [Discord](https://discord.gg/2VDbEQ8)!
 
 ## Having trouble?
