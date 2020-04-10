@@ -1,6 +1,11 @@
 ### Currently known issues
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-> Network Overlay breaks Stadia Party voice-chat functionality. 
+> Network Overlay breaks Stadia Party voice-chat functionality. [1]
 
-**Being worked on and should be resolved in version 2.0.**
+[1] Being worked on and should be resolved in version 2.0.
+
+### Found an issue that's not known? 
+![Heading divider](https://i.imgur.com/GDIiUJH.png)
+
+Head over to the [Stadia+ official Discord server](https://discord.gg/2VDbEQ8) to give feedback.
