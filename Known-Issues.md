@@ -1,7 +1,7 @@
 ### Currently known issues
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-There are no currently known issues.
+[1] Network Overlay crashes/doesn't work at all. 
 
 ### Found an issue that's not known? 
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
