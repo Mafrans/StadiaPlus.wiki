@@ -10,7 +10,7 @@ If you're new to Stadia+, make sure to read through our [[Getting Started]] guid
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 - Network monitoring via in-game overlay
-- Forced 4K resolution for displays with less than 4K resolution
+- Forced 4K resolution for displays with less than 4K resolution (2160p)
 - Forced usage of either H.264 or VP9 codec
 - Filtering and sorting games in your library
 - Hiding and showing games in your library
