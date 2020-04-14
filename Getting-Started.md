@@ -70,7 +70,7 @@ Force resolution allows you to force Stadia to send 4k data, even if your screen
 
 ![](https://i.imgur.com/BCWPifH.png)
 
-The network monitor is one of the most useful features in Stadia+. It allows you to monitor the data used by Stadia and see which resolution/framerate you are currently running at. The network monitor can be enabled and customized through the "Monitor" tab found in the Stadia menu.
+The [Network Monitor](https://github.com/Mafrans/StadiaPlus/wiki/Network-Monitor) is one of the most useful features in Stadia+. It allows you to monitor the data used by Stadia and see which resolution/framerate you are currently running at. The network monitor can be enabled and customized through the "Monitor" tab found in the Stadia menu.
 
 **Keep in mind** that the current implementation of the network monitor is not very stable, and will sometimes not work (seemingly at random, I have no clue why). Reloading the page sometimes fixes this issue, but it will often require multiple reloads and, if you're unlucky, may not work at all.
 
