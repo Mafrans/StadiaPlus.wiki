@@ -1,7 +1,8 @@
 ### Currently known issues
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-[1] Network Overlay crashes/doesn't work at all. 
+[1] 4K often doesn't work.
+[2] Changing the language settings then exiting the settings tab and reopening it (without closing the popup) will reset the language to English (US).
 
 See [this in Getting Started](https://github.com/Mafrans/StadiaPlus/wiki/Getting-Started#network-monitor) for a way to resolve the issue.
 
