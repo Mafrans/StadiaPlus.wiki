@@ -1,4 +1,4 @@
-To clear the Stadia+ cache, follow these steps.
+## To clear the Stadia+ cache, follow these steps.
 
 1. Open the popup and navigate to the settings page.  
 ![](https://i.imgur.com/amC6IRg.png)
