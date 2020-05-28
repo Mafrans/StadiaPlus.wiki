@@ -19,4 +19,4 @@ To test your code, open `chrome://extensions` in your chrome browser, enable Dev
 
 ### Questions
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)  
-For answers to additional questions, please contact Mafrans on the [Stadia+ Discord](https://discord.gg/2VDbEQ8);
+For answers to additional questions, please contact Mafrans on the [Stadia+ Discord](https://discord.gg/2VDbEQ8).
