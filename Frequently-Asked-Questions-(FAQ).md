@@ -19,5 +19,5 @@ A: This largely depends on your system and network setup. I recommend trying bot
 **Q: I am not getting 4K with the force 4K option, what am I doing wrong?**  
 A: The force 4K option is largely dependent on your system, your network and the current situation. It is speculated that Google may have started limiting the amount of clients getting 4K simultaneously due to the ongoing COVID-19 pandemic.
 
-**Q: How can I support you / is there any page I can donate to.**  
+**Q: How can I support you / is there any page I can donate to?**  
 A: At the moment, I do not accept donations. This may change in the future.
