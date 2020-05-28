@@ -11,7 +11,7 @@ A: Stadia+ 2.0 uses a different API for network monitoring than Stadia+ 1.4 did.
 A: See the [[Network Monitor]] article for information about each of the statistics.
 
 **Q: Are the statistics shown in bits or bytes?**  
-A: Bits, though they will likely be changed to bytes some time in the future.
+A: Statistics shown in bits will be displayed as Xbit (e.g kbit, Mbit, Gbit). Statistics shown in bytes will be displayed as XB (e.g kB, MB, GB).
 
 **Q: Which one of VP9 and H264 is better?**  
 A: This largely depends on your system and network setup. I recommend trying both out and choosing whichever feels the best to you. VP9 is required to run 4K.
