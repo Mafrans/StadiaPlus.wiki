@@ -6,7 +6,7 @@ Stadia+ DB is an addon service that collects and displays your achievements and 
 ### How does it work?
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
-Stadia+ DB collects game data whenever you start or stop playing a game, making sure it's always up to date. It then sends the data to our servers which store it in a personal profile that you can find at https://stadiaplus.dev/profile/<username>/<tag>. For example, a profile url may look something like this: https://stadiaplus.dev/profile/Mafrans/0000. If you're a founder, you can omit the tag and only use https://stadiaplus.dev/profile/Mafrans.
+Stadia+ DB collects game data whenever you start or stop playing a game, making sure it's always up to date. It then sends the data to our servers which store it in a personal profile that you can find at https://stadiaplus.dev/profile/username/tag. For example, a profile url may look something like this: https://stadiaplus.dev/profile/Mafrans/0000. If you're a founder, you can omit the tag and only use https://stadiaplus.dev/profile/Mafrans.
 
 ### What do I need to sign up?
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
