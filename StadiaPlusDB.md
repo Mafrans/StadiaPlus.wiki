@@ -22,3 +22,8 @@ You can read an abbreviated version of our privacy policy at https://stadiaplus.
 ![Heading divider](https://i.imgur.com/GDIiUJH.png)
 
 You can read an abbreviated version of our terms and conditions at https://stadiaplus.dev/terms-and-conditions/tldr.
+
+### How can I contribute to Stadia+ DB?
+![Heading divider](https://i.imgur.com/GDIiUJH.png)^
+
+You can contribute to Stadia+ DB by checking out the [GitHub](https://github.com/Mafrans/StadiaPlusDB) or by [supporting me on Patreon](https://patreon.com/Mafrans)
