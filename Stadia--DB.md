@@ -1,3 +1,5 @@
+### What is Stadia+ DB
+![Heading divider](https://i.imgur.com/GDIiUJH.png)
 Stadia+ DB is an addon service that collects and displays your achievements and playtime in a personal profile on [the Stadia+ website](https://stadiaplus.dev). It also lets you compare yourself to others, displaying how rare your achievements are.
 
 ### How does it work?
